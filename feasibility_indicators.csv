@@ -1,0 +1,8 @@
+indikator,poin_maks,dasar_penilaian,aturan,jumlah_keyword
+masalah_nyata,30,keyword,Poin penuh bila judul memuat minimal satu keyword kategori ini,94
+analisis_algoritma,25,keyword,Poin penuh bila judul memuat minimal satu keyword kategori ini,82
+metodologi,15,keyword,Poin penuh bila judul memuat minimal satu keyword kategori ini,86
+teknologi_modern,10,keyword,"1 keyword = 70% poin (dibulatkan), 2 keyword atau lebih = poin penuh",181
+kompleksitas,10,jumlah_kata,">= 10 kata = poin penuh, 7-9 kata = setengah poin, < 7 kata = 0",
+evaluasi,5,keyword,Poin penuh bila judul memuat minimal satu keyword kategori ini,67
+kebaruan,5,keyword,Poin penuh bila judul memuat minimal satu keyword kategori ini,83

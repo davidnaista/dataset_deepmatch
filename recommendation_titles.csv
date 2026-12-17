@@ -1,0 +1,30 @@
+kategori_slug,judul
+iot,Dashboard Web Monitoring Kualitas Udara Real-Time Berbasis IoT dengan Prediksi Polusi Menggunakan LSTM
+iot,Sistem Monitoring Energi Gedung Cerdas Berbasis IoT dengan Optimasi Konsumsi Menggunakan Genetic Algorithm
+iot,Platform IoT untuk Pemantauan Kondisi Tanah Pertanian dengan Prediksi Hasil Panen Berbasis Machine Learning
+iot,Sistem Monitoring Kualitas Air Sungai Real-Time dengan Sensor IoT dan Prediksi Pencemaran Menggunakan ARIMA
+ml,Sistem Prediksi Ketersediaan Parkir Kampus Menggunakan Gradient Boosting dan Computer Vision
+ml,Platform Analisis Sentimen Ulasan Produk Menggunakan BERT dan Transformers untuk Pengambilan Keputusan
+ml,Sistem Prediksi Risiko Dropout Mahasiswa Menggunakan Random Forest dan Explainable AI
+ml,Aplikasi Deteksi Penyakit Tanaman Berbasis Deep Learning dengan MobileNet dan Transfer Learning
+ml,Sistem Klasifikasi Dokumen Akademik Otomatis Menggunakan CNN dan Text Mining
+nlp,Platform Web Monitoring Kesehatan Mental Mahasiswa dengan Analisis Teks Berbasis BERT
+nlp,Sistem Deteksi Hoaks Berita Menggunakan NLP dan Graph Neural Network
+nlp,Aplikasi Rangkuman Otomatis Dokumen Akademik Menggunakan T5 Transformer dan Extractive Summarization
+nlp,Chatbot Konseling Mahasiswa Berbasis NLP dengan Deteksi Emosi Menggunakan RoBERTa
+rekomendasi,Sistem Rekomendasi Mata Kuliah Adaptif Menggunakan Collaborative Filtering dan Matrix Factorization
+rekomendasi,Platform Rekomendasi Karir Berbasis Kompetensi Mahasiswa Menggunakan Knowledge Graph
+rekomendasi,Sistem Rekomendasi Skripsi Berbasis Content-Based Filtering dengan Analisis Topik LDA
+rekomendasi,Aplikasi Rekomendasi Buku Perpustakaan Digital Menggunakan Hybrid Filtering dan Deep Learning
+prediksi,Sistem Prediksi Harga Properti Berbasis Web Menggunakan Ensemble Learning dan GIS
+prediksi,Aplikasi Prediksi Cuaca Lokal Berbasis Machine Learning dengan Data Sensor IoT
+prediksi,Platform Prediksi Tren Pasar UMKM Menggunakan Time Series Analysis dan LSTM
+prediksi,Sistem Prediksi Kelulusan Mahasiswa Menggunakan Gradient Boosting dan SMOTE
+keamanan,Sistem Deteksi Penipuan Transaksi Digital Menggunakan Isolation Forest dan Autoencoder
+keamanan,Platform Keamanan Jaringan Berbasis Anomaly Detection dengan Deep Learning
+keamanan,Sistem Klasifikasi Malware Menggunakan Graph Neural Network dan Static Analysis
+keamanan,Aplikasi Deteksi Intrusi Jaringan Real-Time Menggunakan Ensemble Learning
+default,Dashboard Analitik Akademik Berbasis Web dengan Machine Learning dan Visualisasi Data Interaktif
+default,Sistem Intelligent Decision Support untuk Penerimaan Mahasiswa Baru Menggunakan AHP dan Fuzzy Logic
+default,Platform Collaborative Learning Adaptif dengan Rekomendasi Konten Berbasis Reinforcement Learning
+default,Sistem Monitoring Performa Dosen dan Mahasiswa Berbasis Data Analytics dengan Prediksi Tren

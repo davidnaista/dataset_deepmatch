@@ -1,0 +1,26 @@
+peran,kode,skenario,n,berhasil,berhasil_dengan_bantuan,gagal,rata_kemudahan_1_5
+mahasiswa,M1,Cek judul tanpa login,3,3,0,0,5.0
+mahasiswa,M2,Baca indikator yang belum terpenuhi dan sarannya,3,3,0,0,4.67
+mahasiswa,M3,Lihat judul mirip dan judul rekomendasi,3,3,0,0,4.67
+mahasiswa,M4,Unduh surat keterangan (PDF) dan pindai QR code,3,3,0,0,4.67
+mahasiswa,M5,Ganti bahasa ke EN lalu kembali ke ID,3,2,1,0,4.0
+mahasiswa,M6,Login pertama dengan NPM sebagai username dan password,3,3,0,0,4.67
+mahasiswa,M7,Ganti password bawaan (minimal 8 karakter),3,3,0,0,4.0
+mahasiswa,M8,Ajukan judul uji dan pilih calon Pembimbing 1 dan 2,3,2,1,0,5.0
+mahasiswa,M9,Buka detail pengajuan dan baca linimasa,3,3,0,0,4.67
+mahasiswa,M10,Kirim judul revisi dengan catatan perubahan,3,3,0,0,4.67
+dosen,D1,Login ke panel dosen di /dmadmin,3,3,0,0,5.0
+dosen,D2,Saring pengajuan yang Menunggu tinjauan,3,3,0,0,4.67
+dosen,D3,"Buka pengajuan; baca hasil cek, riwayat versi, saran pembimbing",3,3,0,0,5.0
+dosen,D4,Minta revisi dan tulis catatan untuk mahasiswa,3,2,0,1,4.67
+dosen,D5,Bandingkan versi lama dan baru,3,3,0,0,4.67
+dosen,D6,Setujui dengan Pembimbing 1 dan Pembimbing 2 yang berbeda,3,3,0,0,5.0
+dosen,D7,Coba setujui tanpa Pembimbing 2 atau dengan dosen yang sama,3,2,0,1,5.0
+admin_prodi,A1,Login ke panel admin dan baca dashboard,1,1,0,0,5.0
+admin_prodi,A2,"Tambah judul dengan Pembimbing 1 dan 2, lalu cari kembali",1,1,0,0,4.0
+admin_prodi,A3,Import file Excel judul skripsi dari template,1,1,0,0,5.0
+admin_prodi,A4,Reset password seorang mahasiswa ke NPM,1,1,0,0,4.0
+admin_prodi,A5,Ubah kuota bimbingan seorang dosen,1,1,0,0,4.0
+admin_prodi,A6,"Tambah sinonim baru, lalu cek judul yang memakainya",1,1,0,0,4.0
+admin_prodi,A7,Buka Riwayat cek dan export hasil saringan ke Excel,1,1,0,0,5.0
+admin_prodi,A8,Buka Pengaturan dan baca threshold serta bobot,1,1,0,0,5.0

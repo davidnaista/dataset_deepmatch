@@ -1,0 +1,8 @@
+slug,nama,prioritas,pemicu,is_default
+iot,IoT & monitoring,10,iot;internet of things;sensor;monitoring;pemantauan,0
+nlp,Teks & NLP,20,sentimen;teks;nlp;bahasa;chatbot;text mining,0
+rekomendasi,Sistem rekomendasi,30,rekomendasi;recommendation,0
+prediksi,Prediksi & peramalan,40,prediksi;forecasting;peramalan;prediction,0
+keamanan,Keamanan & deteksi,50,keamanan;deteksi;security;detection;intrusi,0
+ml,Machine learning,60,machine learning;deep learning;klasifikasi;clustering,0
+default,Umum,999,,1

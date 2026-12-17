@@ -1,0 +1,20 @@
+grup,parameter,nilai,keterangan
+threshold,similarity_reject,80,Kemiripan (%) >= nilai ini: ditolak
+threshold,similarity_revise,50,Kemiripan (%) >= nilai ini: revisi
+threshold,similarity_display,40,Judul dengan kemiripan (%) >= nilai ini ditampilkan
+threshold,score_very_feasible,80,Skor kelayakan >= nilai ini: sangat layak
+threshold,score_feasible_revise,60,Skor kelayakan >= nilai ini: layak dengan revisi; di bawahnya tidak layak
+base_weight,cosine,0.35,Bobot dasar Cosine TF-IDF
+base_weight,jaccard,0.4,Bobot dasar Jaccard
+base_weight,levenshtein,0.2,Bobot dasar Levenshtein
+base_weight,similar_text,0.05,Bobot dasar Similar Text
+adaptive,alpha,0.5,Kekuatan penyesuaian bobot per judul (0 = statis)
+adaptive,beta,0.3,Besar koreksi untuk judul pendek
+adaptive,length_ref,8,Panjang judul acuan (kata)
+prefilter,prefilter_after,1500,Pre-filter aktif bila corpus lebih besar dari nilai ini
+prefilter,prefilter_candidates,300,"Jumlah kandidat (skor 0,6 cosine + 0,4 jaccard) yang dihitung penuh"
+feasibility,rejected_topic_penalty,20,Pengurangan skor per keyword topik yang ditolak
+display,top_similar,5,Jumlah judul mirip yang ditampilkan
+input,title_min_length,10,Panjang judul minimal (karakter)
+input,title_max_length,500,Panjang judul maksimal (karakter)
+legacy_increment1,weights,35/30/20/15,"Bobot tetap rilis Increment 1: cosine/similar_text/jaccard/levenshtein (tanpa IDF, tanpa stemming)"

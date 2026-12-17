@@ -1,0 +1,185 @@
+keahlian,term
+data mining,data mining
+data mining,klasterisasi
+data mining,clustering
+data mining,k-means
+data mining,apriori
+data mining,klasifikasi
+data mining,naive bayes
+data mining,decision tree
+data mining,c4.5
+data mining,random forest
+data mining,asosiasi
+data science,data science
+data science,machine learning
+data science,analisis data
+data science,prediksi
+data science,forecasting
+data science,regresi
+data science,visualisasi data
+data science,big data
+data science,analisis sentimen
+information systems audit,audit
+information systems audit,cobit
+information systems audit,itil
+information systems audit,tata kelola
+information systems audit,iso 27001
+information systems audit,manajemen risiko
+information systems audit,evaluasi sistem informasi
+information systems audit,kematangan
+information systems audit,maturity
+it architecture,arsitektur
+it architecture,enterprise architecture
+it architecture,togaf
+it architecture,zachman
+it architecture,arsitektur sistem
+it architecture,arsitektur enterprise
+it architecture,perencanaan strategis sistem informasi
+computer networking,jaringan
+computer networking,network
+computer networking,mikrotik
+computer networking,routing
+computer networking,wifi
+computer networking,lan
+computer networking,vpn
+computer networking,qos
+computer networking,bandwidth
+cybersecurity,keamanan
+cybersecurity,cybersecurity
+cybersecurity,kriptografi
+cybersecurity,enkripsi
+cybersecurity,firewall
+cybersecurity,intrusi
+cybersecurity,phishing
+cybersecurity,malware
+cybersecurity,penetration testing
+cybersecurity,vulnerability
+database management,basis data
+database management,database
+database management,data warehouse
+database management,sql
+database management,nosql
+database management,normalisasi
+database management,etl
+artificial intelligence,kecerdasan buatan
+artificial intelligence,artificial intelligence
+artificial intelligence,machine learning
+artificial intelligence,deep learning
+artificial intelligence,neural network
+artificial intelligence,cnn
+artificial intelligence,lstm
+artificial intelligence,chatbot
+artificial intelligence,computer vision
+artificial intelligence,yolo
+digital forensics,forensik
+digital forensics,digital forensics
+digital forensics,forensik digital
+digital forensics,bukti digital
+digital forensics,investigasi
+information technology,teknologi informasi
+information technology,aplikasi
+information technology,sistem informasi
+information technology,web
+information technology,android
+programming,pemrograman
+programming,aplikasi
+programming,web
+programming,android
+programming,framework
+programming,api
+programming,rest api
+programming,laravel
+programming,flutter
+business intelligence,business intelligence
+business intelligence,dashboard
+business intelligence,data warehouse
+business intelligence,olap
+business intelligence,etl
+business intelligence,kpi
+business intelligence,visualisasi
+business intelligence,pelaporan
+ui/ux design,ui/ux
+ui/ux design,ui ux
+ui/ux design,ux
+ui/ux design,user experience
+ui/ux design,user interface
+ui/ux design,antarmuka
+ui/ux design,design thinking
+ui/ux design,usability
+ui/ux design,user centered design
+ui/ux design,prototipe
+ui/ux design,figma
+internet of things,iot
+internet of things,internet of things
+internet of things,sensor
+internet of things,monitoring
+internet of things,arduino
+internet of things,esp32
+internet of things,nodemcu
+internet of things,mikrokontroler
+internet of things,smart home
+mobile application development,mobile
+mobile application development,android
+mobile application development,ios
+mobile application development,flutter
+mobile application development,aplikasi mobile
+mobile application development,react native
+islamic studies,syariah
+islamic studies,zakat
+islamic studies,wakaf
+islamic studies,halal
+islamic studies,islam
+islamic studies,islami
+islamic studies,masjid
+islamic studies,pesantren
+islamic studies,haji
+islamic studies,umrah
+islamic studies,al-quran
+islamic studies,hadis
+islamic studies,baznas
+information systems,sistem informasi
+information systems,pengelolaan
+information systems,manajemen
+information systems,administrasi
+information systems,pelayanan
+information systems,pencatatan
+decision support systems,sistem pendukung keputusan
+decision support systems,spk
+decision support systems,saw
+decision support systems,topsis
+decision support systems,ahp
+decision support systems,moora
+decision support systems,electre
+decision support systems,profile matching
+decision support systems,wp
+decision support systems,sistem pakar
+software engineering,rekayasa perangkat lunak
+software engineering,software engineering
+software engineering,pengujian
+software engineering,black box
+software engineering,agile
+software engineering,scrum
+software engineering,waterfall
+software engineering,prototype
+software engineering,rad
+software engineering,incremental
+fullstack web development,web
+fullstack web development,website
+fullstack web development,laravel
+fullstack web development,framework
+fullstack web development,fullstack
+fullstack web development,rest api
+fullstack web development,api
+fullstack web development,react
+fullstack web development,vue
+fullstack web development,node.js
+human-computer interaction (hci),interaksi manusia
+human-computer interaction (hci),human computer interaction
+human-computer interaction (hci),hci
+human-computer interaction (hci),usability
+human-computer interaction (hci),user experience
+human-computer interaction (hci),user centered design
+human-computer interaction (hci),eye tracking
+human-computer interaction (hci),heuristic
+human-computer interaction (hci),system usability scale
+human-computer interaction (hci),sus

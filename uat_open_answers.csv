@@ -1,0 +1,34 @@
+kode,pertanyaan,peran,jawaban
+T1,Fitur apa yang paling membantu Anda? Mengapa?,mahasiswa,Fitur rekomendasi dosen pembimbing yang sesuai dengan judul karena bisa menjadi gambaran harus bagai mana untuk saat bimbingan nanti
+T1,Fitur apa yang paling membantu Anda? Mengapa?,mahasiswa,Pengecekan kemiripan judul karena memudahkan saya mengecek judul.
+T1,Fitur apa yang paling membantu Anda? Mengapa?,mahasiswa,"pengecekan judu, dikarenakan menjadi bahan pertimbangan untuk melakukan pengajuan judul"
+T1,Fitur apa yang paling membantu Anda? Mengapa?,dosen,cek
+T1,Fitur apa yang paling membantu Anda? Mengapa?,dosen,Mapping dosen pembimbing ke mahasiswa
+T1,Fitur apa yang paling membantu Anda? Mengapa?,dosen,"Deep Research karena memungkinkan saya menggali informasi secara mendalam, membandingkan berbagai sumber, dan memahami suatu permasalahan dari berbagai sudut pandang"
+T1,Fitur apa yang paling membantu Anda? Mengapa?,admin_prodi,merekomendasikan pembimbing
+T2,Bagian mana yang paling membingungkan atau sulit dipakai?,mahasiswa,Tidak ada
+T2,Bagian mana yang paling membingungkan atau sulit dipakai?,mahasiswa,Sejauh ini cukup mudah digunakan.
+T2,Bagian mana yang paling membingungkan atau sulit dipakai?,mahasiswa,tidak ada
+T2,Bagian mana yang paling membingungkan atau sulit dipakai?,dosen,cek prentasi kemiripan
+T2,Bagian mana yang paling membingungkan atau sulit dipakai?,dosen,Tidak ada
+T2,Bagian mana yang paling membingungkan atau sulit dipakai?,admin_prodi,bagian manajeman dosen
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,mahasiswa,Tidak ada
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,mahasiswa,"Belum ada, sejauh ini hasilnya cukup sesuai."
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,mahasiswa,tidak ada
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,dosen,okay
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,dosen,Tidak ada
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,dosen,Tidak ada
+T3,Apakah ada hasil pengecekan yang menurut Anda tidak tepat? Ceritakan contohnya.,admin_prodi,"tepat, karena memberikan point revisi sehingga memberikan alur perbaikan"
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,mahasiswa,Lebih cepat dan informasi yang di berikan jelas
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,mahasiswa,Lebih praktis dan cepat dibandingkan cara sebelumnya.
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,mahasiswa,mempermudah mahasiswa dalam mengajukan judul penelitian dan membantu mahasiswa untuk menentukan pembimbing nya sendiri
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,dosen,okay
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,dosen,Sebelumnya manual
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,dosen,"DeepMatch lebih praktis, cepat, dan efisien dibandingkan cara manual sebelumnya. Proses pemeriksaan dan pengajuan judul menjadi lebih mudah, sehingga menghemat waktu dan membantu mendapatkan hasil yang lebih terstruktur."
+T4,Bagaimana DeepMatch dibandingkan dengan cara pemeriksaan atau pengajuan judul sebelumnya?,admin_prodi,lebih baik dan lebih presisi sehingga cocok untuk di gunakan
+T5,Fitur atau perbaikan apa yang Anda sarankan?,mahasiswa,Tidak ada
+T5,Fitur atau perbaikan apa yang Anda sarankan?,mahasiswa,Semoga hasil pengecekan bisa lebih jelas dan mudah dipahami.
+T5,Fitur atau perbaikan apa yang Anda sarankan?,mahasiswa,bagian mode bahasa terjadi delay saat di klik
+T5,Fitur atau perbaikan apa yang Anda sarankan?,dosen,tunitin
+T5,Fitur atau perbaikan apa yang Anda sarankan?,dosen,Tidak ada
+T5,Fitur atau perbaikan apa yang Anda sarankan?,admin_prodi,pembatasan kuota maksimal untuk setiap dosen berdasarkan pada rata rata yang ada

@@ -1,0 +1,594 @@
+kategori,term
+masalah_nyata,penunjang
+masalah_nyata,kecamatan
+masalah_nyata,studi kasus
+masalah_nyata,layanan
+masalah_nyata,desa
+masalah_nyata,provinsi
+masalah_nyata,toko
+masalah_nyata,di
+masalah_nyata,prediksi
+masalah_nyata,pada
+masalah_nyata,uji
+masalah_nyata,penerapan
+masalah_nyata,prediction
+masalah_nyata,forecasting
+masalah_nyata,deteksi
+masalah_nyata,detection
+masalah_nyata,monitoring
+masalah_nyata,pemantauan
+masalah_nyata,optimasi
+masalah_nyata,optimization
+masalah_nyata,analisis
+masalah_nyata,analysis
+masalah_nyata,klasifikasi
+masalah_nyata,classification
+masalah_nyata,rekomendasi
+masalah_nyata,recommendation
+masalah_nyata,identifikasi
+masalah_nyata,identification
+masalah_nyata,pengenalan
+masalah_nyata,recognition
+masalah_nyata,sistem pakar
+masalah_nyata,expert system
+masalah_nyata,keterlambatan
+masalah_nyata,kemacetan
+masalah_nyata,antrian
+masalah_nyata,parkir
+masalah_nyata,mobilitas mahasiswa
+masalah_nyata,kehadiran
+masalah_nyata,aktivitas mahasiswa
+masalah_nyata,evaluasi pembelajaran
+masalah_nyata,penilaian otomatis
+masalah_nyata,anomali
+masalah_nyata,anomaly
+masalah_nyata,serangan
+masalah_nyata,attack
+masalah_nyata,malware
+masalah_nyata,phishing
+masalah_nyata,spam
+masalah_nyata,keamanan
+masalah_nyata,security
+masalah_nyata,kerentanan
+masalah_nyata,vulnerability
+masalah_nyata,penyalahgunaan
+masalah_nyata,kualitas udara
+masalah_nyata,polusi
+masalah_nyata,konsumsi energi
+masalah_nyata,efisiensi energi
+masalah_nyata,kelembaban
+masalah_nyata,suhu
+masalah_nyata,getaran
+masalah_nyata,kualitas air
+masalah_nyata,monitoring lingkungan
+masalah_nyata,sentimen
+masalah_nyata,emosi
+masalah_nyata,perilaku
+masalah_nyata,clickstream
+masalah_nyata,traffic jaringan
+masalah_nyata,visualisasi data
+masalah_nyata,big data
+masalah_nyata,data realtime
+masalah_nyata,predictive maintenance
+masalah_nyata,downtime
+masalah_nyata,kerusakan mesin
+masalah_nyata,efisiensi produksi
+masalah_nyata,aktivitas fisik
+masalah_nyata,stress
+masalah_nyata,kesehatan
+masalah_nyata,fatigue
+masalah_nyata,wearable monitoring
+masalah_nyata,smart campus
+masalah_nyata,smart environment
+masalah_nyata,smart parking
+masalah_nyata,smart monitoring
+masalah_nyata,decision support
+masalah_nyata,sistem pendukung keputusan
+masalah_nyata,spk
+masalah_nyata,peningkatan
+masalah_nyata,improvement
+masalah_nyata,efektivitas
+masalah_nyata,efisiensi
+masalah_nyata,otomatisasi
+masalah_nyata,automation
+masalah_nyata,real-time
+masalah_nyata,realtime
+teknologi_modern,berbasis
+teknologi_modern,teknologi
+teknologi_modern,technology
+teknologi_modern,machine learning
+teknologi_modern,deep learning
+teknologi_modern,artificial intelligence
+teknologi_modern,ai
+teknologi_modern,neural network
+teknologi_modern,artificial neural network
+teknologi_modern,ann
+teknologi_modern,lstm
+teknologi_modern,gru
+teknologi_modern,cnn
+teknologi_modern,rnn
+teknologi_modern,gnn
+teknologi_modern,transformer
+teknologi_modern,bert
+teknologi_modern,roberta
+teknologi_modern,gpt
+teknologi_modern,autoencoder
+teknologi_modern,gan
+teknologi_modern,diffusion model
+teknologi_modern,random forest
+teknologi_modern,decision tree
+teknologi_modern,gradient boosting
+teknologi_modern,xgboost
+teknologi_modern,lightgbm
+teknologi_modern,catboost
+teknologi_modern,svm
+teknologi_modern,support vector machine
+teknologi_modern,naive bayes
+teknologi_modern,knn
+teknologi_modern,k-nearest neighbor
+teknologi_modern,k-means
+teknologi_modern,dbscan
+teknologi_modern,hierarchical clustering
+teknologi_modern,transfer learning
+teknologi_modern,federated learning
+teknologi_modern,reinforcement learning
+teknologi_modern,semi-supervised learning
+teknologi_modern,self-supervised learning
+teknologi_modern,few-shot learning
+teknologi_modern,nlp
+teknologi_modern,natural language processing
+teknologi_modern,text mining
+teknologi_modern,text classification
+teknologi_modern,sentiment analysis
+teknologi_modern,topic modeling
+teknologi_modern,semantic search
+teknologi_modern,cosine similarity
+teknologi_modern,tf-idf
+teknologi_modern,word embedding
+teknologi_modern,computer vision
+teknologi_modern,image processing
+teknologi_modern,object detection
+teknologi_modern,face recognition
+teknologi_modern,ocr
+teknologi_modern,yolo
+teknologi_modern,opencv
+teknologi_modern,image segmentation
+teknologi_modern,iot
+teknologi_modern,internet of things
+teknologi_modern,smart device
+teknologi_modern,smart system
+teknologi_modern,smart campus
+teknologi_modern,smart parking
+teknologi_modern,sensor
+teknologi_modern,sensor network
+teknologi_modern,wearable
+teknologi_modern,edge computing
+teknologi_modern,fog computing
+teknologi_modern,cloud
+teknologi_modern,cloud computing
+teknologi_modern,microservices
+teknologi_modern,serverless
+teknologi_modern,docker
+teknologi_modern,kubernetes
+teknologi_modern,devops
+teknologi_modern,containerization
+teknologi_modern,virtualization
+teknologi_modern,nginx
+teknologi_modern,load balancing
+teknologi_modern,api
+teknologi_modern,restful
+teknologi_modern,rest api
+teknologi_modern,graphql
+teknologi_modern,websocket
+teknologi_modern,socket.io
+teknologi_modern,mqtt
+teknologi_modern,grpc
+teknologi_modern,streaming
+teknologi_modern,real-time
+teknologi_modern,realtime
+teknologi_modern,server sent events
+teknologi_modern,big data
+teknologi_modern,analytics
+teknologi_modern,predictive analytics
+teknologi_modern,business intelligence
+teknologi_modern,dashboard analytics
+teknologi_modern,data warehouse
+teknologi_modern,data lake
+teknologi_modern,etl
+teknologi_modern,visualization
+teknologi_modern,mongodb
+teknologi_modern,postgresql
+teknologi_modern,timescaledb
+teknologi_modern,firebase
+teknologi_modern,redis
+teknologi_modern,elasticsearch
+teknologi_modern,vector database
+teknologi_modern,blockchain
+teknologi_modern,cybersecurity
+teknologi_modern,encryption
+teknologi_modern,authentication
+teknologi_modern,authorization
+teknologi_modern,zero trust
+teknologi_modern,penetration testing
+teknologi_modern,intrusion detection
+teknologi_modern,anomaly detection
+teknologi_modern,gis
+teknologi_modern,geographic information system
+teknologi_modern,spatial
+teknologi_modern,geospatial
+teknologi_modern,heatmap
+teknologi_modern,mapping
+teknologi_modern,location intelligence
+teknologi_modern,augmented reality
+teknologi_modern,virtual reality
+teknologi_modern,mixed reality
+teknologi_modern,extended reality
+teknologi_modern,ar
+teknologi_modern,vr
+teknologi_modern,xr
+teknologi_modern,chatbot
+teknologi_modern,recommendation system
+teknologi_modern,collaborative filtering
+teknologi_modern,content-based
+teknologi_modern,hybrid recommendation
+teknologi_modern,personalization
+teknologi_modern,time series
+teknologi_modern,forecasting
+teknologi_modern,prediction
+teknologi_modern,predictive maintenance
+teknologi_modern,deteksi
+teknologi_modern,detection
+teknologi_modern,klasifikasi
+teknologi_modern,classification
+teknologi_modern,segmentasi
+teknologi_modern,segmentation
+teknologi_modern,clustering
+teknologi_modern,anomali
+teknologi_modern,anomaly
+teknologi_modern,sentimen
+teknologi_modern,analisis
+teknologi_modern,recognition
+teknologi_modern,identification
+teknologi_modern,flutter
+teknologi_modern,react native
+teknologi_modern,next.js
+teknologi_modern,vue
+teknologi_modern,nuxt
+teknologi_modern,svelte
+teknologi_modern,progressive web app
+teknologi_modern,pwa
+teknologi_modern,optimization
+teknologi_modern,parallel computing
+teknologi_modern,distributed system
+teknologi_modern,high availability
+teknologi_modern,fault tolerance
+teknologi_modern,clean architecture
+teknologi_modern,event-driven architecture
+teknologi_modern,cqrs
+teknologi_modern,domain driven design
+teknologi_modern,green computing
+teknologi_modern,energy efficiency
+teknologi_modern,carbon monitoring
+teknologi_modern,digital twin
+teknologi_modern,simulation
+teknologi_modern,automation
+teknologi_modern,robotics
+teknologi_modern,autonomous system
+analisis_algoritma,algoritma
+analisis_algoritma,metode
+analisis_algoritma,pendekatan
+analisis_algoritma,menggunakan
+analisis_algoritma,berbasis
+analisis_algoritma,model
+analisis_algoritma,framework
+analisis_algoritma,arsitektur
+analisis_algoritma,pipeline
+analisis_algoritma,engine
+analisis_algoritma,artificial intelligence
+analisis_algoritma,ai
+analisis_algoritma,machine learning
+analisis_algoritma,deep learning
+analisis_algoritma,neural network
+analisis_algoritma,neural
+analisis_algoritma,transformer
+analisis_algoritma,nlp
+analisis_algoritma,computer vision
+analisis_algoritma,learning
+analisis_algoritma,supervised learning
+analisis_algoritma,unsupervised learning
+analisis_algoritma,reinforcement learning
+analisis_algoritma,classification
+analisis_algoritma,regression
+analisis_algoritma,clustering
+analisis_algoritma,forecasting
+analisis_algoritma,prediction
+analisis_algoritma,svm
+analisis_algoritma,support vector machine
+analisis_algoritma,decision tree
+analisis_algoritma,random forest
+analisis_algoritma,forest
+analisis_algoritma,gradient boosting
+analisis_algoritma,xgboost
+analisis_algoritma,lightgbm
+analisis_algoritma,catboost
+analisis_algoritma,naive bayes
+analisis_algoritma,k-nearest neighbor
+analisis_algoritma,knn
+analisis_algoritma,k-means
+analisis_algoritma,dbscan
+analisis_algoritma,cnn
+analisis_algoritma,convolutional neural network
+analisis_algoritma,rnn
+analisis_algoritma,lstm
+analisis_algoritma,gru
+analisis_algoritma,autoencoder
+analisis_algoritma,gan
+analisis_algoritma,bert
+analisis_algoritma,roberta
+analisis_algoritma,gpt
+analisis_algoritma,association rule
+analisis_algoritma,apriori
+analisis_algoritma,data mining
+analisis_algoritma,text mining
+analisis_algoritma,sentiment analysis
+analisis_algoritma,topic modeling
+analisis_algoritma,genetic algorithm
+analisis_algoritma,particle swarm optimization
+analisis_algoritma,pso
+analisis_algoritma,simulated annealing
+analisis_algoritma,fuzzy logic
+analisis_algoritma,anomaly detection
+analisis_algoritma,fraud detection
+analisis_algoritma,intrusion detection
+analisis_algoritma,malware detection
+analisis_algoritma,phishing detection
+analisis_algoritma,recommendation system
+analisis_algoritma,collaborative filtering
+analisis_algoritma,content based filtering
+analisis_algoritma,sensor fusion
+analisis_algoritma,predictive maintenance
+analisis_algoritma,edge computing
+analisis_algoritma,regresi
+analisis_algoritma,anova
+analisis_algoritma,bayesian
+analisis_algoritma,monte carlo
+analisis_algoritma,cosine similarity
+analisis_algoritma,tf-idf
+analisis_algoritma,semantic similarity
+analisis_algoritma,vector search
+metodologi,metode
+metodologi,menggunakan
+metodologi,agile
+metodologi,scrum
+metodologi,extreme programming
+metodologi,xp
+metodologi,waterfall
+metodologi,prototype
+metodologi,prototyping
+metodologi,iterative
+metodologi,incremental
+metodologi,spiral
+metodologi,sdlc
+metodologi,rup
+metodologi,rad
+metodologi,rapid application development
+metodologi,lean
+metodologi,kanban
+metodologi,devops
+metodologi,design thinking
+metodologi,user-centered
+metodologi,user centered design
+metodologi,ucd
+metodologi,human centered design
+metodologi,hcd
+metodologi,heuristic evaluation
+metodologi,design sprint
+metodologi,experimental
+metodologi,eksperimental
+metodologi,survei
+metodologi,survey
+metodologi,kuantitatif
+metodologi,kualitatif
+metodologi,mixed method
+metodologi,mixed methods
+metodologi,literature review
+metodologi,systematic review
+metodologi,systematic literature review
+metodologi,slr
+metodologi,mapping study
+metodologi,case study
+metodologi,studi kasus
+metodologi,action research
+metodologi,field research
+metodologi,comparative study
+metodologi,crisp-dm
+metodologi,cross industry standard process for data mining
+metodologi,knowledge discovery in database
+metodologi,kdd
+metodologi,machine learning pipeline
+metodologi,data preprocessing
+metodologi,feature engineering
+metodologi,data cleaning
+metodologi,data labeling
+metodologi,blackbox testing
+metodologi,black box testing
+metodologi,whitebox testing
+metodologi,white box testing
+metodologi,integration testing
+metodologi,unit testing
+metodologi,usability testing
+metodologi,performance testing
+metodologi,stress testing
+metodologi,load testing
+metodologi,alpha testing
+metodologi,beta testing
+metodologi,anova
+metodologi,regresi
+metodologi,regression
+metodologi,correlation
+metodologi,hipotesis
+metodologi,validitas
+metodologi,reliabilitas
+metodologi,sampling
+metodologi,observasi
+metodologi,wawancara
+metodologi,interview
+metodologi,questionnaire
+metodologi,kuesioner
+metodologi,pengembangan
+metodologi,perancangan
+metodologi,implementasi
+metodologi,rancang bangun
+metodologi,rancangan
+metodologi,pembangunan
+metodologi,desain
+evaluasi,akurasi
+evaluasi,accuracy
+evaluasi,precision
+evaluasi,recall
+evaluasi,f1-score
+evaluasi,f1
+evaluasi,specificity
+evaluasi,sensitivity
+evaluasi,rmse
+evaluasi,mae
+evaluasi,mse
+evaluasi,mape
+evaluasi,auc
+evaluasi,roc
+evaluasi,roc-auc
+evaluasi,confusion matrix
+evaluasi,classification report
+evaluasi,silhouette score
+evaluasi,cross validation
+evaluasi,k-fold
+evaluasi,validation score
+evaluasi,response time
+evaluasi,latency
+evaluasi,throughput
+evaluasi,performance
+evaluasi,benchmark
+evaluasi,scalability
+evaluasi,availability
+evaluasi,reliability
+evaluasi,real-time performance
+evaluasi,black box testing
+evaluasi,black box
+evaluasi,white box
+evaluasi,unit test
+evaluasi,integration test
+evaluasi,system test
+evaluasi,stress test
+evaluasi,load test
+evaluasi,security testing
+evaluasi,penetration testing
+evaluasi,vulnerability testing
+evaluasi,usability testing
+evaluasi,sus
+evaluasi,system usability scale
+evaluasi,ueq
+evaluasi,user experience questionnaire
+evaluasi,ux
+evaluasi,ui testing
+evaluasi,accessibility testing
+evaluasi,lighthouse
+evaluasi,seo score
+evaluasi,web vitals
+evaluasi,page speed
+evaluasi,gtmetrix
+evaluasi,kinerja
+evaluasi,efisiensi
+evaluasi,efektivitas
+evaluasi,validasi
+evaluasi,pengujian
+evaluasi,evaluasi
+evaluasi,analisis
+evaluasi,perbandingan
+evaluasi,improvement
+evaluasi,optimasi
+evaluasi,optimization
+evaluasi,studi kasus
+evaluasi,komparasi
+kebaruan,real-time
+kebaruan,real time
+kebaruan,live monitoring
+kebaruan,streaming
+kebaruan,event-driven
+kebaruan,otomatis
+kebaruan,automated
+kebaruan,automation
+kebaruan,auto-detection
+kebaruan,auto-scaling
+kebaruan,adaptif
+kebaruan,adaptive
+kebaruan,cerdas
+kebaruan,intelligent
+kebaruan,smart
+kebaruan,smart system
+kebaruan,smart campus
+kebaruan,smart environment
+kebaruan,smart monitoring
+kebaruan,context-aware
+kebaruan,artificial intelligence
+kebaruan,machine learning
+kebaruan,deep learning
+kebaruan,neural network
+kebaruan,transformer
+kebaruan,bert
+kebaruan,roberta
+kebaruan,computer vision
+kebaruan,nlp
+kebaruan,generative ai
+kebaruan,predictive analytics
+kebaruan,recommendation system
+kebaruan,hybrid
+kebaruan,ensemble
+kebaruan,multi-modal
+kebaruan,multi model
+kebaruan,fusion model
+kebaruan,stacking
+kebaruan,boosting
+kebaruan,iot
+kebaruan,internet of things
+kebaruan,wearable
+kebaruan,sensor
+kebaruan,edge computing
+kebaruan,fog computing
+kebaruan,cybersecurity
+kebaruan,blockchain
+kebaruan,zero trust
+kebaruan,anomaly detection
+kebaruan,threat detection
+kebaruan,big data
+kebaruan,data mining
+kebaruan,analytics
+kebaruan,visual analytics
+kebaruan,forecasting
+kebaruan,prediction
+kebaruan,clustering
+kebaruan,classification
+kebaruan,cloud computing
+kebaruan,microservices
+kebaruan,serverless
+kebaruan,containerization
+kebaruan,docker
+kebaruan,kubernetes
+kebaruan,websocket
+kebaruan,realtime notification
+kebaruan,personalized
+kebaruan,gamification
+kebaruan,interactive dashboard
+kebaruan,immersive
+kebaruan,augmented reality
+kebaruan,virtual reality
+kebaruan,green computing
+kebaruan,energy efficiency
+kebaruan,sustainability
+kebaruan,carbon monitoring
+kebaruan,novel
+kebaruan,inovatif
+kebaruan,innovation
+kebaruan,state-of-the-art
+kebaruan,cutting-edge
+kebaruan,next generation
+kebaruan,advanced system
